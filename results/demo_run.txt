@@ -1,0 +1,55 @@
+{
+  "source": "data/demo.csv",
+  "sha256": "0188c07fa92f1b1713818b9afd59b9ae1e0519659fb1a470483ebdaa8f6748c0",
+  "audit": {
+    "raw_rows": 120,
+    "invalid_core_rows": 0,
+    "missing_by_column": {
+      "clothing_id": 0,
+      "age": 0,
+      "title": 0,
+      "review_text": 0,
+      "rating": 0,
+      "recommended_ind": 0,
+      "positive_feedback_count": 0,
+      "division_name": 0,
+      "department_name": 0,
+      "class_name": 0
+    },
+    "exact_duplicate_candidates": 0,
+    "retained_rows": 120,
+    "text_available": 120
+  },
+  "mean_rating": 4.125,
+  "recommendation_pct": 70.83333333333334,
+  "low_rating_pct": 29.166666666666668,
+  "products": 3,
+  "ratings": {
+    "2": 35,
+    "5": 85
+  },
+  "tests": [
+    {
+      "group": "department_name",
+      "status": "exploratory",
+      "n": 120,
+      "chi2": 0.08067226890756303,
+      "p": 0.9604665389909697,
+      "df": 2,
+      "cramers_v": 0.025928148942086577,
+      "min_expected": 11.666666666666666,
+      "p_bonferroni": 1
+    },
+    {
+      "group": "age_group",
+      "status": "exploratory",
+      "n": 120,
+      "chi2": 2.7831932773109247,
+      "p": 0.594737322258459,
+      "df": 4,
+      "cramers_v": 0.1522933922103135,
+      "min_expected": 5.833333333333333,
+      "p_bonferroni": 1
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "source": "data/reviews.csv",
+  "sha256": "bd93cc515747ad1f87b8bc863c9e40da758509e6db6506a96d06976e61e36ee0",
+  "audit": {
+    "raw_rows": 23486,
+    "invalid_core_rows": 0,
+    "missing_by_column": {
+      "clothing_id": 0,
+      "age": 0,
+      "title": 3810,
+      "review_text": 845,
+      "rating": 0,
+      "recommended_ind": 0,
+      "positive_feedback_count": 0,
+      "division_name": 14,
+      "department_name": 14,
+      "class_name": 14
+    },
+    "exact_duplicate_candidates": 21,
+    "retained_rows": 23486,
+    "text_available": 22642
+  },
+  "mean_rating": 4.196031678446734,
+  "recommendation_pct": 82.23622583666865,
+  "low_rating_pct": 10.248658775440687,
+  "products": 1206,
+  "ratings": {
+    "1": 842,
+    "2": 1565,
+    "3": 2871,
+    "4": 5077,
+    "5": 13131
+  },
+  "tests": [
+    {
+      "group": "department_name",
+      "status": "exploratory",
+      "n": 23472,
+      "chi2": 50.243426369384586,
+      "p": 1.2356077447849027e-09,
+      "df": 5,
+      "cramers_v": 0.04626627938469459,
+      "min_expected": 21.15149965916837,
+      "p_bonferroni": 2.4712154895698053e-09
+    },
+    {
+      "group": "age_group",
+      "status": "exploratory",
+      "n": 23486,
+      "chi2": 31.74518863429155,
+      "p": 2.156759596385767e-06,
+      "df": 4,
+      "cramers_v": 0.03676498793227565,
+      "min_expected": 493.4776462573448,
+      "p_bonferroni": 4.313519192771534e-06
+    }
+  ]
+}

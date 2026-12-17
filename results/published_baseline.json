@@ -1,0 +1,11 @@
+{
+  "source": "Mike Polinowski (2023), Plotly & Seaborn to Explore Text Dataset",
+  "url": "https://mpolinowski.github.io/docs/Development/Python/2023-05-14-visualizing-text-datasets/2023-05-14/",
+  "raw_rows": 23486,
+  "rating_sum": 98548,
+  "recommendation_sum": 19314,
+  "age_sum": 1014561,
+  "feedback_sum": 59559,
+  "text_and_division_complete_department_counts": {"Tops": 10048, "Dresses": 6145, "Bottoms": 3662, "Intimate": 1653, "Jackets": 1002, "Trend": 118},
+  "note": "Published summary totals, not independently downloaded raw data. Department counts are from a different, complete-case subset."
+}
